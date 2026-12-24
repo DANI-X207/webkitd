@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>No website here · Wispbyte</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; background: #0a141d; color: #fff; font: 16px/1.55 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { width: min(520px, 100%); padding: 36px 32px; border: 1px solid rgba(255,255,255,.08); border-radius: 16px; background: #0b151e; }
+    .kicker { margin: 0 0 14px; color: rgba(255,255,255,.42); font-size: 11.5px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+    h1 { margin: 0 0 10px; font-size: 28px; line-height: 1.2; letter-spacing: -.02em; }
+    p { margin: 0 0 24px; color: rgba(255,255,255,.62); }
+    code { padding: 2px 7px; border-radius: 6px; background: rgba(255,255,255,.06); color: #7ba4ff; font: 14px "JetBrains Mono", ui-monospace, Consolas, monospace; word-break: break-all; }
+    a.btn { display: inline-block; padding: 11px 18px; border-radius: 10px; background: #5282ff; color: #fff; font-weight: 600; text-decoration: none; }
+    a.btn:hover { background: #2563eb; }
+    .foot { margin: 22px 0 0; font-size: 13px; color: rgba(255,255,255,.42); }
+    .foot a { color: rgba(255,255,255,.62); }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="kicker">Wispbyte</p>
+    <h1>Nothing here (yet)</h1>
+    <p>There's no page at <code id="where">this address</code>. If it's yours, check the file name in your File Manager. If not, the name might be free to take.</p>
+    <a class="btn" href="https://wispbyte.com/client/sites/new">Make a free website</a>
+    <p class="foot">Free websites with SSL by <a href="https://wispbyte.com">Wispbyte</a>.</p>
+  </main>
+  <script>
+    document.getElementById('where').textContent = location.host + (location.pathname === '/' ? '' : location.pathname);
+  </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"ad1e724011d5481d94e46ed7c3ea9380","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
